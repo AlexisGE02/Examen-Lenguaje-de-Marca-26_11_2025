@@ -17,6 +17,7 @@ function ingresarDinero(){
 	}else{
 	saldo += Number(document.getElementById("ingreso").value);
 	document.getElementById("saldo").innerText=saldo+"€";}
+	document.getElementById("listaMovimientos").innerHTML += "<li>Ingresados: " + Number(document.getElementById("ingreso").value) +"€"+ "</li>";
 }
 function retirarDinero(){
 	
@@ -28,14 +29,16 @@ function retirarDinero(){
 	}else{
 	saldo -= Number(document.getElementById("ingreso").value);	
 	document.getElementById("saldo").innerText=saldo+"€";}
+	document.getElementById("listaMovimientos").innerHTML += "<li>Retirados: " + Number(document.getElementById("ingreso").value) +"€"+ "</li>";
 	}
+	
 }
 
 
 function invertirDinero(){
 	document.getElementById("listaInversion").innerHTML ="";
 	let dineroInversion = Number(document.getElementById("inversion").value);
-	
+	document.getElementById("listaMovimientos").innerHTML += "<li>Consulta de inversion de: " + Number(document.getElementById("inversion").value) +"€"+"</li>";
 	if (dineroInversion>5000){alert("Las Inversiones de más de 5000€ debe consultarlas con un gestor en nuestras oficinas, lamentamos las molestias")
 	}else{	if (dineroInversion<1000){
 			dineroInversion = (dineroInversion * 1.01);
