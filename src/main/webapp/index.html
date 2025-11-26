@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>IMAGIN</title>
+</head>
+<body>
+<form onsubmit="return false">
+<h1>IMAGIN</h1>
+<label>Escriba el su nombre para dirigirle a su cuenta <input type="text" name="nombre" id="nombre"></label>
+<button onclick="loging()">LOGING</button>
+<fieldset><legend><h2 id="titulo"></h2></legend>
+<h2 id="saldo">0€</h2>
+<button onclick="cambiarEuros()">€</button><button onclick="cambiarDolares()">$</button>
+<br>
+<label>Ingrese la cantidad que desee: <input type="text" name="ingreso" id="ingreso"></label>
+<button onclick="ingresarDinero()" disabled id="botonUno" >INGRESAR</button>
+<button onclick="retirarDinero()" disabled id="botonDos">RETIRAR</button>
+<label>Acepte los terminos y condiciones legales para efectuar sus transacciones: 
+<input type="checkbox" id="check" onchange="condiciones()"></label>
+
+</fieldset>
+<fieldset><legend><h2>INVERSIONES</h2></legend>
+<label>Ingrese la cantidad que desee invertir: <input type="text" name="inversion" id="inversion"></label>
+<button onclick="invertirDinero()">INVERTIR</button>
+<label>EVOLUCION DE SU INVERSION EN UN AÑO</label>
+<ol id="listaInversion">
+
+</ol>
+
+</fieldset>
+<fieldset><legend><h2>MOVIMIENTOS EN SUS CUENTAS</h2></legend>
+<ul id="listaMovimientos">
+
+</ul>
+</fieldset>
+</form>
+
+<script type="text/javascript" src="javaScript.js"></script>
+</body>
+</html>
